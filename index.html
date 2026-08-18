@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Elite Event Tents | Event Decoration & Rentals</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      color: #222;
+      background: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111827;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      max-width: 1100px;
+      margin: auto;
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .hero {
+      min-height: 75vh;
+      background: #f3f4f6;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-content {
+      max-width: 1100px;
+      margin: auto;
+      padding: 70px 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 7vw, 70px);
+      line-height: 1.05;
+      max-width: 800px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: #4b5563;
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #111827;
+      color: white;
+      padding: 13px 22px;
+      text-decoration: none;
+      border-radius: 6px;
+      margin-right: 8px;
+    }
+
+    section {
+      padding: 80px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .title {
+      font-size: 36px;
+      margin-bottom: 35px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 30px;
+    }
+
+    .service-icon {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .service h3 {
+      margin-bottom: 10px;
+    }
+
+    .service p {
+      color: #6b7280;
+    }
+
+    .gallery {
+      background: #f9fafb;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .gallery-item {
+      height: 240px;
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: pointer;
+      position: relative;
+      background: #e5e7eb;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-label {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 15px;
+      color: white;
+      background: rgba(0,0,0,0.65);
+    }
+
+    .packages {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .package {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 30px;
+    }
+
+    .package h3 {
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 25px;
+      font-weight: bold;
+      margin: 15px 0;
+    }
+
+    .package ul {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+
+    .package li {
+      margin-bottom: 8px;
+    }
+
+    .contact {
+      background: #111827;
+      color: white;
+    }
+
+    .contact p {
+      color: #d1d5db;
+      max-width: 650px;
+      margin-bottom: 25px;
+    }
+
+    .contact a {
+      color: white;
+      text-decoration: none;
+    }
+
+    footer {
+      background: #111827;
+      color: #9ca3af;
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #374151;
+    }
+
+    @media (max-width: 800px) {
+
+      nav ul {
+        gap: 12px;
+        font-size: 14px;
+      }
+
+      .services,
+      .gallery-grid,
+      .packages {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 550px) {
+
+      nav {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      section {
+        padding: 60px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+
+    <nav>
+
+      <div class="logo">
+        Elite Event Tents
+      </div>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+
+        <h1>
+          Beautiful tents for unforgettable events.
+        </h1>
+
+        <p>
+          We provide elegant party tents, event furniture,
+          lighting and complete decoration services for weddings,
+          birthdays, corporate events and celebrations.
+        </p>
+
+        <a href="#gallery" class="btn">
+          View Our Work
+        </a>
+
+        <a href="#contact" class="btn">
+          Book Your Event
+        </a>
+
+      </div>
+
+    </section>
+
+    <section id="services">
+
+      <div class="container">
+
+        <h2 class="title">
+          Our Services
+        </h2>
+
+        <div class="services">
+
+          <div class="service">
+
+            <div class="service-icon">🎪</div>
+
+            <h3>Party Tents</h3>
+
+            <p>
+              Elegant and spacious tents suitable for weddings,
+              birthdays, outdoor parties and corporate events.
+            </p>
+
+          </div>
+
+          <div class="service">
+
+            <div class="service-icon">🪑</div>
+
+            <h3>Event Furniture</h3>
+
+            <p>
+              Comfortable chairs, tables and stylish furniture
+              arrangements designed to match your event.
+            </p>
+
+          </div>
+
+          <div class="service">
+
+            <div class="service-icon">💡</div>
+
+            <h3>Lighting & Decoration</h3>
+
+            <p>
+              Beautiful lighting, fabrics, flowers and decorations
+              that transform ordinary spaces into memorable venues.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="gallery" id="gallery">
+
+      <div class="container">
+
+        <h2 class="title">
+          Our Event Gallery
+        </h2>
+
+        <div class="gallery-grid">
+
+          <div class="gallery-item">
+
+            <img
+              src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=80"
+              alt="Wedding event tent">
+
+            <div class="gallery-label">
+              Wedding Setup
+            </div>
+
+          </div>
+
+          <div class="gallery-item">
+
+            <img
+              src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=900&q=80"
+              alt="Elegant outdoor event">
+
+            <div class="gallery-label">
+              Outdoor Celebration
+            </div>
+
+          </div>
+
+          <div class="gallery-item">
+
+            <img
+              src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=900&q=80"
+              alt="Decorated event">
+
+            <div class="gallery-label">
+              Luxury Decoration
+            </div>
+
+          </div>
+
+          <div class="gallery-item">
+
+            <img
+              src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80"
+              alt="Party decoration">
+
+            <div class="gallery-label">
+              Birthday Party
+            </div>
+
+          </div>
+
+          <div class="gallery-item">
+
+            <img
+              src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80"
+              alt="Wedding decoration">
+
+            <div class="gallery-label">
+              Wedding Reception
+            </div>
+
+          </div>
+
+          <div class="gallery-item">
+
+            <img
+              src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=900&q=80"
+              alt="Event tent decoration">
+
+            <div class="gallery-label">
+              Corporate Event
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="packages">
+
+      <div class="container">
+
+        <h2 class="title">
+          Event Packages
+        </h2>
+
+        <div class="packages">
+
+          <div class="package">
+
+            <h3>Basic Setup</h3>
+
+            <div class="price">
+              ₦150,000
+            </div>
+
+            <ul>
+              <li>✓ Party Tent</li>
+              <li>✓ Chairs & Tables</li>
+              <li>✓ Basic Lighting</li>
+              <li>✓ Setup & Breakdown</li>
+            </ul>
+
+            <a href="#contact" class="btn">
+              Book Now
+            </a>
+
+          </div>
+
+          <div class="package">
+
+            <h3>Premium Setup</h3>
+
+            <div class="price">
+              ₦300,000
+            </div>
+
+            <ul>
+              <li>✓ Large Party Tent</li>
+              <li>✓ Premium Furniture</li>
+              <li>✓ Decorative Lighting</li>
+              <li>✓ Fabric Decoration</li>
+            </ul>
+
+            <a href="#contact" class="btn">
+              Book Now
+            </a>
+
+          </div>
+
+          <div class="package">
+
+            <h3>Luxury Setup</h3>
+
+            <div class="price">
+              ₦500,000+
+            </div>
+
+            <ul>
+              <li>✓ Luxury Event Tent</li>
+              <li>✓ Premium Furniture</li>
+              <li>✓ Full Decoration</li>
+              <li>✓ Lighting Design</li>
+            </ul>
+
+            <a href="#contact" class="btn">
+              Book Now
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="contact" id="contact">
+
+      <div class="container">
+
+        <h2 class="title">
+          Book Your Event
+        </h2>
+
+        <p>
+          Planning a wedding, birthday, corporate event or party?
+          Contact us to discuss your event requirements and get
+          a customized quote.
+        </p>
+
+        <p>
+          📞 <a href="tel:07017095926">07017095926</a>
+        </p>
+
+        <p>
+          ✉️
+          <a href="mailto:joshuaagwatu245@gmail.com">
+            joshuaagwatu245@gmail.com
+          </a>
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+
+    <p>
+      © 2026 Elite Event Tents. All rights reserved.
+    </p>
+
+  </footer>
+
+</body>
+  </html>
